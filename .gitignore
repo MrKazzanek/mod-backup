@@ -1,0 +1,17 @@
+# Gradle
+.gradle/
+build/
+gradlew
+gradlew.bat
+gradle/
+settings.gradle
+build.gradle
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# MCreator cache
+run/
+logs/
